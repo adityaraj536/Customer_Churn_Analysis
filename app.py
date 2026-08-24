@@ -2,7 +2,6 @@ import streamlit as st
 import joblib
 import numpy as np
 import os
-
 # load model and scaler
 
 base_dir = os.path.dirname(os.path.abspath(__file__))
