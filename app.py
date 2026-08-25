@@ -10,7 +10,6 @@ scaler = joblib.load(os.path.join(base_dir, "scaler (1).pkl"))
 st.title("Churn Prediction App")
 
 st.divider()
-
 st.write("Please enter the values and hit the predict button for getting a prediction")
 
 st.divider()
